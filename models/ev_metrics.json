@@ -1,0 +1,95 @@
+{
+  "best_model": "Gradient Boosting (HistGB)",
+  "dataset_rows": 8000,
+  "train_rows": 6400,
+  "test_rows": 1600,
+  "best_metrics": {
+    "name": "Gradient Boosting (HistGB)",
+    "train_time_s": 1.93,
+    "energy_r2": 0.9892,
+    "energy_mae_wh_km": 11.18,
+    "energy_rmse_wh_km": 16.26,
+    "range_r2": 0.9799,
+    "range_mae_km": 14.16,
+    "range_rmse_km": 31.07,
+    "range_mape_pct": 5.66
+  },
+  "all_models": [
+    {
+      "name": "Polynomial Ridge (deg=2)",
+      "train_time_s": 0.1,
+      "energy_r2": 0.9784,
+      "energy_mae_wh_km": 18.05,
+      "energy_rmse_wh_km": 23.01,
+      "range_r2": 0.8722,
+      "range_mae_km": 37.08,
+      "range_rmse_km": 78.25,
+      "range_mape_pct": 11.85
+    },
+    {
+      "name": "Random Forest",
+      "train_time_s": 0.89,
+      "energy_r2": 0.9779,
+      "energy_mae_wh_km": 15.89,
+      "energy_rmse_wh_km": 23.28,
+      "range_r2": 0.9755,
+      "range_mae_km": 15.28,
+      "range_rmse_km": 34.24,
+      "range_mape_pct": 7.26
+    },
+    {
+      "name": "Gradient Boosting (HistGB)",
+      "train_time_s": 1.93,
+      "energy_r2": 0.9892,
+      "energy_mae_wh_km": 11.18,
+      "energy_rmse_wh_km": 16.26,
+      "range_r2": 0.9799,
+      "range_mae_km": 14.16,
+      "range_rmse_km": 31.07,
+      "range_mape_pct": 5.66
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "elevation_grade_pct",
+      "importance": 1.7854
+    },
+    {
+      "feature": "speed_kmh",
+      "importance": 0.1235
+    },
+    {
+      "feature": "road_surface",
+      "importance": 0.0346
+    },
+    {
+      "feature": "ambient_temp_c",
+      "importance": 0.0274
+    },
+    {
+      "feature": "ac_on",
+      "importance": 0.0178
+    },
+    {
+      "feature": "battery_capacity_kwh",
+      "importance": 0.0159
+    },
+    {
+      "feature": "passenger_count",
+      "importance": 0.0085
+    },
+    {
+      "feature": "cd_a",
+      "importance": 0.0082
+    },
+    {
+      "feature": "mass_kg",
+      "importance": 0.0016
+    }
+  ],
+  "road_surface_distribution": {
+    "Normal": 2791,
+    "Smooth": 2768,
+    "Rough": 2441
+  }
+}

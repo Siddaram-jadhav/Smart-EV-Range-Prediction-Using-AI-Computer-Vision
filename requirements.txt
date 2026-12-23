@@ -1,0 +1,13 @@
+streamlit>=1.40.0
+tensorflow>=2.20.0
+opencv-python-headless>=4.10.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+pillow>=10.0.0
+matplotlib>=3.9.0
+plotly>=5.24.0
+seaborn>=0.13.0
+h5py>=3.12.0
+requests>=2.31.0
