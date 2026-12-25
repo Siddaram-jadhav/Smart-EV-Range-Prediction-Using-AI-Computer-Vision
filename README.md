@@ -1,5 +1,15 @@
 # ⚡ DriveSenseEV — Smart EV Range Prediction Using AI & Computer Vision
 
+## 🚀 Live Demo
+
+**Try DriveSenseEV Online:**
+
+[🌐 Open Live Application](https://drivesenseev.streamlit.app)
+
+## 💻 Source Code
+
+[GitHub Repository](https://github.com/Siddaram-jadhav/Smart-EV-Range-Prediction-Using-AI-Computer-Vision)
+
 DriveSenseEV analyzes road surface imagery using **MobileNetV2 Deep Learning + OpenCV texture analysis** and feeds the detected surface condition (`Smooth`, `Normal`, `Rough`) into a **trained Gradient Boosting EV range engine** to deliver realistic range estimates, optimal cruising speed, trip feasibility checks, and DC fast-charging recommendations.
 
 ---
